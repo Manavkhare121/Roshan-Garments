@@ -55,5 +55,12 @@ function App() {
     </section>
   </main>;
 }
-createRoot(document.getElementById('root')).render(<App/>);
+function CreationCredit() {
+  return <aside className="creation-credit" aria-label="Adverse Creation">
+    <span className="credit-name">Adverse<span>.</span></span>
+    <span className="credit-subtitle">CREATION</span>
+  </aside>;
+}
+
+createRoot(document.getElementById('root')).render(<><App/><CreationCredit/></>);
 

@@ -23,3 +23,18 @@ nav{display:grid;gap:9px;width:min(190px,100%);margin-inline:auto}
 nav a{display:flex;align-items:center;justify-content:center;gap:9px;font-size:.875rem;border-radius:18px;background:#4c293e;color:white;text-decoration:none;padding:12px}a:hover{background:#704058}
 @media(prefers-reduced-motion:reduce){.rain span,section,.garment{animation:none}}
 
+.creation-credit {
+  position: fixed;
+  z-index: 4;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  display: grid;
+  justify-items: center;
+  padding: .5em .65em;
+  color: #45253a;
+  font: 900 clamp(17px, 2vw, 25px)/.94 Arial, sans-serif;
+  pointer-events: none;
+}
+.credit-name { letter-spacing: -.075em; }
+.credit-name span { color: #ff1721; }
+.credit-subtitle { margin-top: .36em; font-size: .32em; letter-spacing: .27em; }
