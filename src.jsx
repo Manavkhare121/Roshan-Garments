@@ -4,9 +4,9 @@ import './style.css';
 
 const clothes = ['👗', '🥻', '👚', '👘', '👖', '🧥'];
 const links = [
-  ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://www.google.com/maps/search/Roshan+Garments'],
-  ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/'],
-  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/?text=Roshan%20Garments'],
+  ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://search.google.com/local/writereview?placeid=ChIJqfXRVQFCfDkRox-RbZwWUps'],
+  ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/roshan___garments?fqnt=emwwZ3RuejdrbXI2'],
+  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://chat.whatsapp.com/JHmotak3Um11QBSlqjs6hT'],
 ];
 
 function ServiceIcon({ name }) {
